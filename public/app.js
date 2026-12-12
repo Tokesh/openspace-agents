@@ -1,4 +1,4 @@
-// Agent Office — панель управления. Сцена живёт в scene.js
+// OpenSpace — панель управления. Сцена живёт в scene.js
 (() => {
   'use strict';
 
@@ -416,7 +416,7 @@
       renderSubtitle();
       Scene.setAgents(agents, selectedId);
       const waiting = agents.filter((a) => a.run && a.run.waiting);
-      document.title = waiting.length ? `(?) ${waiting.map((a) => a.name).join(', ')} ждёт ответа — Agent Office` : 'Agent Office';
+      document.title = waiting.length ? `(?) ${waiting.map((a) => a.name).join(', ')} ждёт ответа — OpenSpace` : 'OpenSpace';
       renderTeam();
       renderDialog();
     } catch (e) { /* сервер перезапускается */ }

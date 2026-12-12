@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Agent Office — локальный сервер. Без зависимостей, нужен только Node 18+.
+// OpenSpace — локальный сервер. Без зависимостей, нужен только Node 18+.
 // Запуск:  node server.js          (по-настоящему)
 //          node server.js --demo   (фейковые новости и запуски, ничего не выполняет)
 
@@ -348,7 +348,7 @@ async function gh(url, opts = {}) {
       Accept: 'application/vnd.github+json',
       Authorization: `Bearer ${token}`,
       'X-GitHub-Api-Version': '2022-11-28',
-      'User-Agent': 'agent-office',
+      'User-Agent': 'openspace-agents',
       ...(opts.headers || {}),
     },
   });
@@ -646,5 +646,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(config.port, '127.0.0.1', () => {
-  console.log(`\n  🏢 Agent Office${DEMO ? ' (демо)' : ''}: http://localhost:${config.port}\n`);
+  console.log(`\n  🏢 OpenSpace${DEMO ? ' (демо)' : ''}: http://localhost:${config.port}\n`);
 });

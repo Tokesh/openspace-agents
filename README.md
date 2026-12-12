@@ -1,4 +1,4 @@
-# Agent Office
+# OpenSpace
 
 A pixel-art office where every employee is one of your AI agents or scripts. Launch them with a click, answer their questions in a game-style dialog, and keep an eye on GitHub news — replies to your PRs, comments on PRs you reviewed, new issues — on the office board.
 
@@ -16,8 +16,8 @@ A pixel-art office where every employee is one of your AI agents or scripts. Lau
 ## Quick start
 
 ```bash
-git clone <this repo>
-cd agent-office
+git clone https://github.com/Tokesh/openspace-agents.git
+cd openspace-agents
 npm run demo     # fake news and fake runs, nothing is executed
 npm start        # the real thing
 ```

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for looking! Agent Office is small on purpose: no dependencies, no build step.
+Thanks for looking! OpenSpace is small on purpose: no dependencies, no build step.
 
 ## Run it
 
