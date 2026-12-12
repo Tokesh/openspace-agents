@@ -1,0 +1,14 @@
+{
+  "name": "agent-office",
+  "version": "0.3.0",
+  "description": "A pixel-art office for your AI agents, scripts and GitHub news",
+  "license": "MIT",
+  "keywords": ["claude-code", "agents", "github", "pixel-art", "dashboard"],
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "test": "node --test test/*.test.js",
+    "test:long": "TEST_SEEDS=20 node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

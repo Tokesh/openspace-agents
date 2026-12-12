@@ -1,0 +1,10 @@
+# личные настройки и данные — не публикуются
+/config.json
+/agents/
+/runs/
+/.read-news.json
+
+# системное
+.DS_Store
+node_modules/
+*.log
